@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube to MP3",
+  "version": "1.0.0",
+  "description": "Paste a YouTube URL, get an MP3 download. Requires the local helper server.",
+  "action": {
+    "default_title": "YouTube to MP3",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["downloads", "storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1:8765/*"]
+}
