@@ -194,3 +194,7 @@ The Chrome Web Store doesn't allow extensions that download from YouTube, so thi
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) does the downloading.
 - [FFmpeg](https://ffmpeg.org/) does the audio encoding. The Windows build comes from [yt-dlp/FFmpeg-Builds](https://github.com/yt-dlp/FFmpeg-Builds).
+
+## License
+
+[MIT](LICENSE). This covers the code in this repository only. yt-dlp and FFmpeg have their own licenses (Unlicense and GPL/LGPL respectively).
